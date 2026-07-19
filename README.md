@@ -20,7 +20,8 @@ Este repositorio agrupa distintos trabajos, apuntes y ejercicios útiles para ma
 
 - Trabajo práctico de “Fundamentos de Informática”.
 - Trabajo práctico de “Programación Orientada a Objetos”.
-- Proyectos personales como “kanban_cli”.
+- Proyecto personal como “kanban_cli”, un tablero kanban desde el terminal.
+- Proyecto personal como "pomodoro", un programa para estudiar bajo el metodo pomodoro.
 - Otros recursos útiles para organizar estudios o proyectos.
 ---
 
