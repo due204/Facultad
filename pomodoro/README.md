@@ -1,6 +1,6 @@
 # 🍅 Pomodoro
 
-Una aplicación **minimalista**, **ligera** y **multiplataforma** escrita en **C#** utilizando **GtkSharp**, diseñada para ayudar a estudiar utilizando la técnica **Pomodoro**.
+Una aplicación **minimalista** y **ligera** escrita en **C#** utilizando **GtkSharp**, diseñada para ayudar a estudiar utilizando la técnica **Pomodoro**.
 
 La aplicación permanece en la bandeja del sistema y permite controlar los ciclos de estudio y descanso con un único clic.
 
@@ -95,10 +95,15 @@ sudo apt install mplayer
 
 ---
 
-# Compilar
+# Compilación
 
 ```bash
-dotnet build
+dotnet publish pomodoro.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -o Pomodoro
+cp alarma.mp3 Pomodoro/alarma.mp3
+cp pomodoro.conf Pomodoro/pomodoro.conf
+cp tomate-rojo.png Pomodoro/tomate-rojo.png
+cp tomate-verde.png Pomodoro/tomate-verde.png
+rm Pomodoro/*.pdb
 ```
 
 ---
@@ -109,39 +114,11 @@ dotnet build
 ./pomodoro
 ```
 
-o
-
-```bash
-dotnet pomodoro.dll
-```
-
 ---
 
 # Distribución
 
-Para distribuir la aplicación basta con copiar los siguientes archivos:
-
-```text
-pomodoro
-pomodoro.dll
-pomodoro.deps.json
-pomodoro.runtimeconfig.json
-
-AtkSharp.dll
-CairoSharp.dll
-GdkSharp.dll
-GioSharp.dll
-GLibSharp.dll
-GtkSharp.dll
-PangoSharp.dll
-
-pomodoro.conf
-
-tomate-rojo.png
-tomate-verde.png
-
-alarma.mp3
-```
+Para distribuir la aplicación basta con distribuir la carpeta llamada Pomodoro.
 
 ---
 
@@ -174,5 +151,5 @@ Las funcionalidades básicas ya se encuentran implementadas y el objetivo es con
 
 # Licencia
 
-Este proyecto se distribuye bajo la licencia MIT.
+Este proyecto se distribuye bajo la licencia GPLv3.
 
