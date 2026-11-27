@@ -138,9 +138,7 @@ Estos valores pueden necesitar ajustes dependiendo de la velocidad del robot y l
 
 Aplicar los conocimientos adquiridos en la materia mediante la construcción de un sistema electrónico funcional, integrando hardware, software y conceptos básicos de inteligencia artificial.
 
-## 👨‍💻 Autor
-
-**Walter Corach**
+## 👨‍💻
 
 Universidad Nacional Arturo Jauretche (UNAJ)
 
@@ -148,4 +146,4 @@ Materia: Arquitectura y Organización de Computadoras.
 
 ## 📄 Licencia
 
-Proyecto académico y experimental. El código fuente se encuentra disponible para consulta, estudio y aprendizaje.
+GPLv3. Proyecto académico y experimental. El código fuente se encuentra disponible para consulta, estudio y aprendizaje.
