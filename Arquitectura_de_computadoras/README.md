@@ -100,6 +100,8 @@ Los valores mostrados son los utilizados en la configuración actual del proyect
 
 ### Entrenamiento
 
+![https://github.com/due204/Facultad/blob/main/Arquitectura_de_computadoras/Entrenado_perceptron.png](https://github.com/due204/Facultad/blob/main/Arquitectura_de_computadoras/Entrenado_perceptron.png)
+
 Con el robot conectado, se deben colocar los sensores en distintas posiciones representativas del recorrido y capturar ejemplos mediante los comandos:
 
 - `I`: posiciones donde debe girar a la izquierda.
