@@ -6,6 +6,8 @@ El objetivo es construir un robot autónomo capaz de seguir una línea negra uti
 
 ## 📸 El proyecto
 
+![https://github.com/due204/Facultad/blob/main/Arquitectura_de_computadoras/Final_R.png](https://github.com/due204/Facultad/blob/main/Arquitectura_de_computadoras/Final_R.png)
+
 Robot móvil con tracción diferencial, capaz de interpretar las lecturas de sus sensores y decidir entre tres acciones: girar a la izquierda, avanzar o girar a la derecha.
 
 ## 🛠️ Componentes utilizados
